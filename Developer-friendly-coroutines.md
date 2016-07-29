@@ -91,7 +91,7 @@ Having such explicit call syntax for calling and waiting allows us having all th
 
 We used simple stack allocator for our examples, but it could be extended to a segmented stack or just fallback to malloc if we run out of pre-allocated stack space.
 
-# Concerns 
+# How can we make it better ? 
 
 ### ExecutorContext
 Having all coroutines accept `ExecutorContext` as their first argument is something we would want to avoid but its currently necessary to pass allocators between coroutines. If we dropped allocator support from the framework, we wouldn't need it. 
